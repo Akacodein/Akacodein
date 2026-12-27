@@ -16,32 +16,21 @@ Here are some ideas to get you started:
 -->
 
 Hello, I'm Akansha 👋
+
 I'm an aspiring developer passionate about programming, technology, and continuous learning.
 
-🌱 Currently learning Artificial Intelligence, Machine Learning, Backend Development & APIs
-🎯 Focused on improving my coding skills and building practical projects.
-🤝 Interested in open-source contributions and collaboration.
-🚀 Always curious to explore new technologies and solve problems.
-🛠️ Technical Skills
+- 🌱 Currently learning Artificial Intelligence, Machine Learning, Backend Development & APIs
+- 🎯 Focused on improving my coding skills and building practical projects.
+- 🤝 Interested in open-source contributions and collaboration.
+- 🚀 Always curious to explore new technologies and solve problems.
+- 🛠️ Technical Skills
 
 Currently Exploring
 
-Artificial Intelligence (AI)
-Machine Learning (ML)
-Backend Development
-APIs and Integration
-📊 GitHub Statistics
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&hide_border=true" alt="Most Used Languages"/>
-</p>
-
-🔥 Contribution Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=default&hide_border=true" alt="GitHub Streak"/>
-</p>
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Backend Development
+- APIs and Integration
 
 🏆 Achievements
 
