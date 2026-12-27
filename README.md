@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 🏆 My Achievements
+
+<div>
+  <a href="https://cloud.layer5.io/user/e1ea38c3-b105-42f0-912d-40709b976cfc?tab=badges&badge=first-design">
+    <img
+      width="175px"
+      src="https://badges.layer5.io/assets/badges/first-design/first-design.png"
+      alt="Layer5 First Design Badge"
+    />
+  </a>
+</div>
