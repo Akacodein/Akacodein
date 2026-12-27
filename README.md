@@ -17,22 +17,22 @@ Here are some ideas to get you started:
 
 Hello, I'm Akansha 👋
 
-I'm an aspiring developer passionate about programming, technology, and continuous learning.
+I'm an aspiring developer passionate about solving problems with tech
 
-- 🌱 Currently learning Artificial Intelligence, Machine Learning, Backend Development & APIs
+- 🌱 Currently learning **Artificial Intelligence**, **Machine Learning**, **Backend Development & APIs**
 - 🎯 Focused on improving my coding skills and building practical projects.
 - 🤝 Interested in open-source contributions and collaboration.
 - 🚀 Always curious to explore new technologies and solve problems.
 - 🛠️ Technical Skills
 
-Currently Exploring
+## Currently Exploring
 
 - Artificial Intelligence (AI)
 - Machine Learning (ML)
 - Backend Development
 - APIs and Integration
 
-🏆 Achievements
+## 🏆 Achievements 
 
 Layer5 – First Design Badge
 
@@ -40,7 +40,7 @@ Layer5 – First Design Badge
 <img width="140" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 First Design Badge"/>
 </a>
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
 <a href="https://github.com/YOUR_USERNAME">
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
